@@ -1,0 +1,1 @@
+Slopless · [Documentation](https://fabriziosalmi.github.io/slopless/) · [npm: @fabriziosalmi/slopless](https://www.npmjs.com/package/@fabriziosalmi/slopless) · [Issues](https://github.com/fabriziosalmi/slopless/issues) · MIT
